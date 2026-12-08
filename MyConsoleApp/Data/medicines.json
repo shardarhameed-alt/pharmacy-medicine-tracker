@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "fullName": "Paracetamol 500mg",
+    "notes": "Pain and fever relief",
+    "expiryDate": "2028-05-31",
+    "quantity": 120,
+    "price": 2.50,
+    "brand": "Panadol"
+  },
+  {
+    "id": 2,
+    "fullName": "Amoxicillin 250mg",
+    "notes": "Antibiotic, prescription only",
+    "expiryDate": "2026-12-20",
+    "quantity": 40,
+    "price": 8.75,
+    "brand": "Amoxil"
+  },
+  {
+    "id": 3,
+    "fullName": "Cetirizine 10mg",
+    "notes": "Allergy relief",
+    "expiryDate": "2027-09-15",
+    "quantity": 6,
+    "price": 4.20,
+    "brand": "Zyrtec"
+  },
+  {
+    "id": 4,
+    "fullName": "Ibuprofen 400mg",
+    "notes": "Take after food",
+    "expiryDate": "2027-11-30",
+    "quantity": 75,
+    "price": 3.99,
+    "brand": "Brufen"
+  },
+  {
+    "id": 5,
+    "fullName": "Omeprazole 20mg",
+    "notes": "For acidity",
+    "expiryDate": "2026-12-28",
+    "quantity": 4,
+    "price": 6.10,
+    "brand": "Losec"
+  }
+]
